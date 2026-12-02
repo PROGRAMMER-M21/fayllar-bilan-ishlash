@@ -1,0 +1,39 @@
+1
+x=("movies.txt", mode="w", encoding="utf-8")
+  s="qadrdon uy,ilm yoli,sensiz{x}\n "
+  x.write(s)
+  x.close
+2
+n=open("shopping.txt",mode="a",encoding="utf-8")
+v='nok','shoptoli','olma'
+n.close()
+3
+matn=["Bugun havo yaxshi Men darsga bordim Python o‘rgandim"]
+
+with open("story.txt",mode="r",encoding="uft-8")as j:
+    soni=len(matn.splint("\n"))
+    print(soni)
+4
+s=open("words.txt",mode="r",endcoding="ufs-8")
+z=s.read()
+k=z.split() # matnni joylar boyicha alohida sozlarga ajratadi
+d=max(k, key=len)# sozlar ichidan eng uzun sozini topamiz
+print(d)#topilgan eng uzun sozini ekranga chiqadi
+s.close
+5
+with open("names.txt",mode="r",encoding="uft-8")as o:
+    p=o.read()
+with open("correct_names.tx", mode="w",encoding="uft-8")as s:
+    s.write(p.upper())
+6
+with open("numbers.txt",mode="r",encoding="uft-8")as sz:
+    k=sz.read()
+    if sz % 2 == 0:
+        print(sz)
+7
+with open("message.txt",mode="r",encoding="uft-8")as w:
+    a=w.read()
+    for i in w:
+        if i.isalpha():#belgilarni aniqlovchi
+            i+=1
+            print(i)
